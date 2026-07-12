@@ -1,4 +1,10 @@
 # 📸 NulasaBoothOS - Photobooth Kiosk Application
+<img width="1425" height="875" alt="Screen Shot 2026-07-13 at 01 27 35" src="https://github.com/user-attachments/assets/bf65e961-254a-49fb-b092-4b039614f032" />
+<img width="1425" height="875" alt="Screen Shot 2026-07-13 at 01 27 16" src="https://github.com/user-attachments/assets/1783bf72-837d-4666-b198-526aabd12f19" />
+<img width="1425" height="875" alt="Screen Shot 2026-07-13 at 01 24 59" src="https://github.com/user-attachments/assets/1e9b36ba-86f6-4759-be81-0554ff8b9fef" />
+<img width="1425" height="875" alt="Screen Shot 2026-07-13 at 01 24 46" src="https://github.com/user-attachments/assets/06f3523f-981f-4eca-8ad6-798bfd0b1079" />
+<img width="1425" height="875" alt="Screen Shot 2026-07-13 at 01 17 58" src="https://github.com/user-attachments/assets/fb7ffc4c-be7b-4976-b830-245f7be4a936" />
+
 
 Aplikasi sistem operasi photobooth kiosk berbasis Electron, Vue 3, dan Flowbite. Aplikasi ini terintegrasi langsung dengan kamera DSLR/Mirrorless untuk pengambilan gambar otomatis berkualitas tinggi.
 
