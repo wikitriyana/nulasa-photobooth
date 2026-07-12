@@ -57,3 +57,6 @@ macOS membutuhkan paket pustaka `gphoto2` resmi yang dipasang menggunakan termin
 * Tarik (*drag-and-drop*) ikon **NulasaBoothOS** ke dalam folder **Applications** Mac Anda.
 * **Catatan Keamanan Mac**: Saat pertama kali membuka aplikasi, jika muncul peringatan *"Developer Cannot be Verified"*, buka **System Settings > Privacy & Security**, gulir ke bawah, lalu klik tombol **Open Anyway**.
 * Berikan izin akses **Kamera** (Camera Permission) saat aplikasi memintanya pertama kali agar layar pratinjau (*preview*) foto Kiosk dapat berjalan lancar.
+
+*Silahkan download disini, atau klik tag
+* Full Changelog: https://github.com/wikitriyana/nulasa-photobooth/releases
