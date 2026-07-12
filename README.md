@@ -1,1 +1,59 @@
-# nulasa-photobooth
+# 📸 NulasaBoothOS - Photobooth Kiosk Application
+
+Aplikasi sistem operasi photobooth kiosk berbasis Electron, Vue 3, dan Flowbite. Aplikasi ini terintegrasi langsung dengan kamera DSLR/Mirrorless untuk pengambilan gambar otomatis berkualitas tinggi.
+
+---
+
+## 📋 Prasyarat Utama (Wajib Sebelum Instalasi)
+
+Agar kamera DSLR/Mirrorless Anda dapat terdeteksi dan dikendalikan oleh aplikasi melalui kabel USB, pastikan langkah-langkah persiapan berikut sudah dilakukan:
+
+1. **Pengaturan Kamera**: Ubah mode koneksi USB pada kamera Anda ke **PC Remote**, **MTP**, atau **PTP** (tergantung merk kamera).
+2. **Koneksi Kabel**: Hubungkan kamera ke laptop menggunakan kabel data USB yang berkualitas (disarankan kabel bawaan kamera).
+3. **Matikan Aplikasi Lain**: Pastikan aplikasi seperti *Sony Imaging Edge*, *EOS Utility*, atau *Lightroom* dalam keadaan tertutup sepenuhnya agar tidak merebut hak akses USB kamera.
+
+---
+
+## 🪟 Panduan Instalasi - WINDOWS
+
+### Langkah 1: Instal Driver Kamera (gphoto2 Backend)
+Windows membutuhkan driver USB generik khusus agar sistem aplikasi dapat mendeteksi kamera Anda.
+* Unduh aplikasi pembantu driver bernama **Zadig** melalui situs resminya di [zadig.akeo.ie](https://akeo.ie).
+* Nyalakan kamera dan hubungkan ke laptop via USB.
+* Buka aplikasi **Zadig**, klik menu **Options** di bagian atas, lalu centang **List All Devices**.
+* Pilih nama kamera Anda pada menu *dropdown* yang muncul (misalnya: *Sony Digital Camera* atau *Canon Digital Camera*).
+* Pada bagian driver tujuan (kolom sebelah kanan panah hijau), ubah tipenya menjadi **libusb-win32** atau **WinUSB**.
+* Klik tombol **Replace Driver** atau **Install Driver**, lalu tunggu hingga prosesnya selesai.
+
+### Langkah 2: Instal Aplikasi Photobooth
+* Unduh file installer terbaru **`NulasaBoothOS-Setup-X.X.X.exe`** dari tab rilis.
+* Klik ganda pada file installer tersebut.
+* Ikuti petunjuk di layar instalasi hingga selesai.
+* Aplikasi akan otomatis membuat pintasan (*shortcut*) di Desktop dan siap dijalankan.
+
+---
+
+## 🍏 Panduan Instalasi - macOS
+
+### Langkah 1: Instal Homebrew dan gphoto2
+macOS membutuhkan paket pustaka `gphoto2` resmi yang dipasang menggunakan terminal melalui manajemen paket Homebrew.
+* Buka aplikasi **Terminal** bawaan Mac Anda.
+* Pasang **Homebrew** terlebih dahulu dengan menyalin perintah berikut lalu tekan *Enter*:
+  ```bash
+  /bin/bash -c "\$(curl -fsSL https://githubusercontent.com)"
+  ```
+* Setelah Homebrew selesai terpasang, instal paket **gphoto2** dengan menjalankan perintah berikut di Terminal:
+  ```bash
+  brew install gphoto2
+  ```
+* Verifikasi apakah kamera sudah terhubung dan terbaca oleh sistem dengan mengetik perintah:
+  ```bash
+  gphoto2 --auto-detect
+  ```
+
+### Langkah 2: Instal Aplikasi Photobooth
+* Unduh file installer terbaru **`NulasaBoothOS-X.X.X-universal.dmg`** dari tab rilis.
+* Klik ganda file `.dmg` yang telah diunduh untuk membukanya.
+* Tarik (*drag-and-drop*) ikon **NulasaBoothOS** ke dalam folder **Applications** Mac Anda.
+* **Catatan Keamanan Mac**: Saat pertama kali membuka aplikasi, jika muncul peringatan *"Developer Cannot be Verified"*, buka **System Settings > Privacy & Security**, gulir ke bawah, lalu klik tombol **Open Anyway**.
+* Berikan izin akses **Kamera** (Camera Permission) saat aplikasi memintanya pertama kali agar layar pratinjau (*preview*) foto Kiosk dapat berjalan lancar.
